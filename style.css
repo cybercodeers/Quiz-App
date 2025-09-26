@@ -1,0 +1,60 @@
+body {
+   background-color: teal;
+}
+
+
+.app {
+    text-align: center;
+    margin-top: 80px;
+}
+
+#ans {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+.ob {
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    border-color: transparent;
+    background-color: lightblue;
+}
+
+.Next {
+    border-radius: 10px;
+    border-color: transparent;
+    padding: 5px;
+    margin-top: 20px;
+    background-color: rgb(78, 153, 179);
+}
+
+.heading {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#question {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.questionnumber {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+.main{
+    text-align: center;
+    margin-top: 250px;
+}
+.btn{
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 9px;
+}
